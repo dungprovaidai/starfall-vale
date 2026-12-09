@@ -1,0 +1,21 @@
+{
+  "name": "starfall-vale",
+  "version": "1.0.0",
+  "description": "First-person magic destruction sandbox",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --dev",
+    "check:map": "node tools/mapcheck.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/spectral": "^5.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "private": true,
+  "type": "module"
+}
